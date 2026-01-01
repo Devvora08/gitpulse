@@ -1,0 +1,101 @@
+### New console messages
+- [LOG] [Fast Refresh] rebuilding @ http://localhost:3001/_next/static/chunks/node_modules_next_dist_c...
+- [LOG] [Fast Refresh] done in 121ms @ http://localhost:3001/_next/static/chunks/node_modules_next_dis...
+
+### Page state
+- Page URL: http://localhost:3001/insights
+- Page Title: GitPulse - Global GitHub Trends Analytics
+- Page Snapshot:
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "GitPulse" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e6]:
+          - link "Languages" [ref=e7] [cursor=pointer]:
+            - /url: /languages
+          - link "Stacks" [ref=e8] [cursor=pointer]:
+            - /url: /stacks
+          - link "Insights" [ref=e9] [cursor=pointer]:
+            - /url: /insights
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e19]:
+        - heading "Weekly Insights" [level=1] [ref=e20]
+        - paragraph [ref=e21]: Curated signals from the open-source ecosystem. Updated Monday.
+      - generic [ref=e22]:
+        - generic [ref=e24]:
+          - generic [ref=e26]:
+            - img [ref=e28]
+            - generic [ref=e31]:
+              - generic [ref=e32]: Trending
+              - generic [ref=e33]: TypeScript Adoption Hits All-Time High
+          - paragraph [ref=e35]: 87% of new JavaScript projects now use TypeScript from the start. The era of optional typing is over—TypeScript is now the default for professional web development.
+        - generic [ref=e37]:
+          - generic [ref=e39]:
+            - img [ref=e41]
+            - generic [ref=e43]:
+              - generic [ref=e44]: Learning
+              - generic [ref=e45]: Rust Enters Top 10 Most Learned Languages
+          - paragraph [ref=e47]: Rust has officially broken into the top 10 most-learned languages among students and junior developers, driven by WebAssembly, systems programming, and blockchain applications.
+        - generic [ref=e49]:
+          - generic [ref=e51]:
+            - img [ref=e53]
+            - generic [ref=e58]:
+              - generic [ref=e59]: Ecosystem
+              - generic [ref=e60]: AI-Assisted Coding Tools See 300% Growth
+          - paragraph [ref=e62]: GitHub Copilot, Cursor, and similar tools now account for 35% of all code written in open-source projects. Developers report 40% faster prototyping when using AI pair programming.
+      - generic [ref=e63]:
+        - heading "What to Learn" [level=2] [ref=e124]
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - button "Beginners" [ref=e67]
+            - button "Frontend" [ref=e68]
+            - button "Backend" [ref=e69]
+            - button "Systems" [ref=e70]
+          - paragraph [ref=e72]:
+            - text: 💡
+            - strong [ref=e73]: "Interactive Mode:"
+            - text: Drag blocks around to explore! The connections stay intact.
+          - generic [ref=e75]:
+            - generic [ref=e77]:
+              - generic:
+                - img:
+                  - generic:
+                    - button "Edge from 1 to 2" [ref=e78] [cursor=pointer]
+                    - button "Edge from 1 to 3" [ref=e81] [cursor=pointer]
+                    - button "Edge from 2 to 4"
+                    - button "Edge from 3 to 5"
+                    - button "Edge from 4 to 6" [ref=e84] [cursor=pointer]
+                    - button "Edge from 5 to 6" [ref=e87] [cursor=pointer]
+                - generic:
+                  - button "🎯 Start Here" [ref=e90]: 🎯 Start Here
+                  - button "Python Best all-rounder" [ref=e91]: Python Best all-rounder
+                  - button "JavaScript Web essential" [ref=e92]: JavaScript Web essential
+                  - button "Git & GitHub Version control" [ref=e93]: Git & GitHub Version control
+                  - button "VS Code Best IDE" [ref=e94]: VS Code Best IDE
+                  - button "Pick a Path Below ⬇" [ref=e95]: Pick a Path Below ⬇
+            - img [ref=e96]
+            - generic [ref=e98]:
+              - button "zoom in" [ref=e99] [cursor=pointer]:
+                - img [ref=e100]
+              - button "zoom out" [ref=e102] [cursor=pointer]:
+                - img [ref=e103]
+              - button "fit view" [ref=e105] [cursor=pointer]:
+                - img [ref=e106]
+            - link "React Flow attribution" [ref=e109] [cursor=pointer]:
+              - /url: https://reactflow.dev
+              - text: React Flow
+          - generic [ref=e111]:
+            - 'heading "The Meta-Skill: Learning How to Learn" [level=3] [ref=e112]'
+            - paragraph [ref=e113]: "Focus on fundamentals: data structures, algorithms, system design. Learn how to learn. Specific languages matter less than you think."
+  - contentinfo [ref=e14]:
+    - generic [ref=e16]:
+      - paragraph [ref=e17]: GitPulse - GitHub Trends
+      - paragraph [ref=e18]: Data refreshed weekly. Not affiliated with GitHub.
+  - button "Open Next.js Dev Tools" [ref=e119] [cursor=pointer]:
+    - img [ref=e120]
+  - alert [ref=e123]
+```
